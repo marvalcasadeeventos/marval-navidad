@@ -1,0 +1,12 @@
+MARVAL NAVIDAD 2026 — ACTUALIZACIÓN
+
+1. Se conserva la estructura y contenido de la versión anterior.
+2. Los botones de cotización/WhatsApp se configuraron para abrir:
+   https://wa.me/51939606940
+3. Se eliminó el uso de fondos fotográficos/evidencias en las secciones.
+4. El fondo queda limpio, con estética navideña: copos de nieve, árboles y trineo.
+5. No se muestra el número de WhatsApp como texto visible por defecto.
+
+Subir a GitHub:
+- Reemplazar los archivos de la versión anterior por los de esta carpeta.
+- Mantener index.html en la raíz del repositorio.
